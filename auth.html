@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход и регистрация - РоссияТур</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="auth">
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">Россия<span>Тур</span></a>
+        <nav class="main-nav">
+            <a href="index.html">Главная</a>
+            <a href="directions.html">Направления</a>
+            <a href="about.html">Описание проекта</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="auth.html" class="active" data-auth-link>Вход / Регистрация</a>
+            <a href="#" data-logout-link style="display: none;">Выход</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-head">
+        <div class="container">
+            <h1>Вход и регистрация</h1>
+            <p>Войдите в аккаунт или создайте новый профиль посетителя портала.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container auth-box">
+            <div class="auth-switch">
+                <button class="switch-btn active" id="showLogin" type="button">Вход</button>
+                <button class="switch-btn" id="showRegister" type="button">Регистрация</button>
+            </div>
+
+            <form class="form-card auth-form" id="loginForm" novalidate>
+                <h2>Вход</h2>
+                <div id="loginMessages" class="message-list"></div>
+
+                <label for="loginName">Логин</label>
+                <input id="loginName" type="text" name="login" placeholder="ваш логин">
+
+                <label for="loginPassword">Пароль</label>
+                <input id="loginPassword" type="password" name="password" placeholder="ваш пароль">
+
+                <button class="btn full-btn" type="submit">Войти</button>
+            </form>
+
+            <form class="form-card auth-form hidden" id="registerForm" novalidate>
+                <h2>Регистрация</h2>
+                <div id="registerMessages" class="message-list"></div>
+
+                <label for="regEmail">Email</label>
+                <input id="regEmail" type="email" name="email" placeholder="example@mail.ru">
+
+                <label for="regLogin">Логин</label>
+                <input id="regLogin" type="text" name="login" placeholder="минимум 5 символов">
+
+                <label for="regPassword">Пароль</label>
+                <input id="regPassword" type="password" name="password" placeholder="минимум 8 символов">
+
+                <button class="btn full-btn" type="submit">Зарегистрироваться</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© 2026 РоссияТур.</p>
+    </div>
+</footer>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

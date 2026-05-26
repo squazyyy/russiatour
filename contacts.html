@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - РоссияТур</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contacts">
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">Россия<span>Тур</span></a>
+        <nav class="main-nav">
+            <a href="index.html">Главная</a>
+            <a href="directions.html">Направления</a>
+            <a href="about.html">Описание проекта</a>
+            <a href="contacts.html" class="active">Контакты</a>
+            <a href="auth.html" data-auth-link>Вход / Регистрация</a>
+            <a href="#" data-logout-link style="display: none;">Выход</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-head">
+        <div class="container">
+            <h1>Контакты</h1>
+            <p>Страница для обратной связи с администрацией портала.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container contact-grid">
+            <div class="contact-card">
+                <h2>Связь с нами</h2>
+                <p><strong>Email:</strong> info@russiatour.local</p>
+                <p><strong>Телефон:</strong> +7 (900) 000-00-00</p>
+                <p><strong>Адрес:</strong> г. Пенза, ул. Пушкина 137</p>
+                <p>Можно отправить вопрос о направлениях, предложить новое место для раздела или оставить отзыв о работе портала.</p>
+            </div>
+
+            <form class="form-card" onsubmit="return showContactMessage()">
+                <h2>Форма обращения</h2>
+                <div id="contactMessages" class="message-list"></div>
+
+                <label for="contactName">Ваше имя</label>
+                <input id="contactName" type="text" placeholder="Введите имя">
+
+                <label for="contactEmail">Email</label>
+                <input id="contactEmail" type="email" placeholder="example@mail.ru">
+
+                <label for="contactText">Сообщение</label>
+                <textarea id="contactText" rows="5" placeholder="Напишите сообщение"></textarea>
+
+                <button class="btn full-btn" type="submit">Отправить</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© 2026 РоссияТур.</p>
+    </div>
+</footer>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
